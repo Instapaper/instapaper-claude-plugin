@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "instapaper": {
+      "type": "http",
+      "url": "https://mcp.instapaper.com/mcp"
+    }
+  }
+}

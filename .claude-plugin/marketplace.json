@@ -1,0 +1,14 @@
+{
+  "name": "instapaper",
+  "description": "Instapaper Claude Plugin",
+  "owner": {
+    "name": "Instant Paper, Inc."
+  },
+  "plugins": [
+    {
+      "name": "instapaper",
+      "source": "./",
+      "description": "Save, read, and organize your Instapaper library."
+    }
+  ]
+}

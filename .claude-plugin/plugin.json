@@ -1,0 +1,18 @@
+{
+  "name": "instapaper",
+  "displayName": "Instapaper",
+  "version": "1.0.0",
+  "description": "Save, read, and organize your Instapaper library.",
+  "author": {
+    "name": "Instant Paper, Inc.",
+    "url": "https://instapaper.com/"
+  },
+  "homepage": "https://instapaper.com/",
+  "repository": "https://github.com/Instapaper/instapaper-claude-plugin",
+  "license": "Apache-2.0",
+  "keywords": ["articles", "read later", "reading", "Instapaper"],
+  "icon": "./assets/instapaper-icon.png",
+  "supportUrl": "https://instapaper.com/docs",
+  "privacyPolicyUrl": "https://instapaper.com/about-legal/legal/privacy-policy",
+  "termsOfServiceUrl": "https://instapaper.com/about-legal/legal/terms-of-service"
+}
