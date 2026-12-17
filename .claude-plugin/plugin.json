@@ -2,7 +2,7 @@
   "name": "instapaper",
   "displayName": "Instapaper",
   "version": "1.0.0",
-  "description": "Save, read, and organize your Instapaper library.",
+  "description": "Save, read, and organize your Instapaper library. Its tools can save, change, and permanently delete articles, highlights, and folders in your own library; they cannot send messages, publish, pay, or change access.",
   "author": {
     "name": "Instant Paper, Inc.",
     "url": "https://instapaper.com/"

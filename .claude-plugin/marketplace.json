@@ -8,7 +8,7 @@
     {
       "name": "instapaper",
       "source": "./",
-      "description": "Save, read, and organize your Instapaper library."
+      "description": "Save, read, and organize your Instapaper library. Its tools can save, change, and permanently delete articles, highlights, and folders in your own library; they cannot send messages, publish, pay, or change access."
     }
   ]
 }
